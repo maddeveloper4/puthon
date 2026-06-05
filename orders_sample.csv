@@ -1,0 +1,9 @@
+external_order_id,customer_email,product_sku,quantity,unit_price_inr,ordered_at
+ORD-001,alice@example.com,SKU-EXC-200,2,4500.00,2026-05-30T10:15:00Z
+ORD-002,bob@example.com,SKU-SMP-500,1,12000.00,2026-05-31T15:30:00Z
+ORD-003,charlie_invalid_email,SKU-EXC-200,3,4500.00,2026-05-30T10:15:00Z
+ORD-004,david@example.500,INVALID-SKU-FORMAT,2,100.00,2026-05-30T10:15:00Z
+ORD-005,eve@example.com,SKU-EXC-200,-1,4500.00,2026-05-30T10:15:00Z
+ORD-006,frank@example.com,SKU-EXC-200,5,-4500.00,2026-05-30T10:15:00Z
+ORD-007,grace@example.com,SKU-EXC-200,2,4500.00,2026-99-99T10:15:00Z
+ORD-008,helen@example.com,SKU-EXC-200,10,150.00,2026-06-01T08:00:00Z
